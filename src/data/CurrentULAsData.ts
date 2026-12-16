@@ -16,7 +16,6 @@ import Jade from "@/public/ulas/jade.webp";
 import Joao from "@/public/ulas/joao.webp";
 import Joy from "@/public/ulas/joy.webp";
 import Justin from "@/public/ulas/justin.webp";
-import Kevin from "@/public/ulas/kevin.webp";
 import Kian from "@/public/ulas/kian.webp";
 import Konstantin from "@/public/ulas/konstantin.webp";
 import Livayaa from "@/public/ulas/livayaa.webp";
@@ -147,12 +146,6 @@ const ULAs: ULA[] = [
     classes: "CS9ABC",
     image: Justin,
     desc: "Hey! My name's Justin, and I'm a 3rd year Data Science Student. Outside of school I love playing tennis, weightlifting, watching tv shows, and making and trying different foods. In the past I utilized the ULA program heavily for the harder classes and that's why I'm participating in it on the other end to give back. Feel free to reach out!",
-  },
-  {
-    name: "Kevin",
-    classes: "CS111, 141",
-    image: Kevin,
-    desc: "Hi everyone! My name is Kevin, and I am a fourth year computer science major. I love getting to meet others interested in computing, and love getting to talk with others about cs, especially algorithms! I love cats, baking, Hamilton, and getting to watch new TV Shows in my spare time!",
   },
   {
     name: "Kian",
