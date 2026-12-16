@@ -8,7 +8,6 @@ const navbarItems: navbarItem[] = [
   { name: "OVERVIEW", link: "/overview" },
   { name: "CALENDARS", link: "/calendar" },
   { name: "ULAs", link: "/ula" },
-  { name: "ALUMNI", link: "/alumni" },
 ];
 
 export default navbarItems;
