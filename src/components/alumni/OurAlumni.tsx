@@ -1,6 +1,6 @@
 "use client";
 
-import Card from "@/components/alumni/Card";
+import Card from "@/components/Card";
 import Alumni from "@/data/AlumniData";
 import { motion } from "motion/react";
 
@@ -21,7 +21,7 @@ const AlumniMapping = () => {
           {...animateAlumni}
           className="relative m-4 flex w-10/12 flex-col items-center justify-center lg:w-1/4"
         >
-          <Card name={Alumnus.name} image={Alumnus.image} />
+          <Card name={Alumnus.name} image={Alumnus.image} hasFlip={false} />
         </motion.div>
       ))}
     </div>

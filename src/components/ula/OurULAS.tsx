@@ -1,6 +1,6 @@
 "use client";
 
-import Card from "@/components/ula/Card";
+import Card from "@/components/Card";
 import ULAs from "@/data/CurrentULAsData";
 import { motion } from "motion/react";
 
